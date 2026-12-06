@@ -1,0 +1,29 @@
+{
+  "variable": "gender",
+  "categories": [
+    "M",
+    "F"
+  ],
+  "normalization": "strip + uppercase; null -> empty string",
+  "mimic_mapping": {
+    "M": "M",
+    "F": "F",
+    "MALE": "M",
+    "FEMALE": "F",
+    "": null
+  },
+  "eicu_mapping": {
+    "M": "M",
+    "F": "F",
+    "MALE": "M",
+    "FEMALE": "F",
+    "": null,
+    "UNKNOWN": null
+  },
+  "unknown_category_policy": "raise_error",
+  "missing_value_policy": "preserve; all-zero at encoding",
+  "one_hot_columns": [
+    "gender_M",
+    "gender_F"
+  ]
+}
